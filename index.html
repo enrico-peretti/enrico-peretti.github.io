@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Enrico Peretti, astrophysicist at INAF Arcetri</title>
-<meta name="claude:search" content="Personal academic website of astrophysicist Enrico Peretti: research themes, a searchable publication list, invited talks and seminars, career path and contact. Dark wine-red first screen with a glowing illustration of a black hole launching a jet and a turbulent wind. Also: researcher homepage, scientist portfolio, publications page.">
+<meta name="claude:search" content="Personal academic website of astrophysicist Enrico Peretti: research themes, publications and talks behind illustrated tiles that open into searchable lists, career path and contact. Dark wine-red first screen with a hand-drawn style sketch of a black hole with jets, winds and flying particles. Also: researcher homepage, scientist portfolio, publications page.">
 <link rel="canonical" href="https://enrico-peretti.github.io/">
 <meta property="og:url" content="https://enrico-peretti.github.io/"><meta property="og:image" content="https://enrico-peretti.github.io/photo.jpg">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://enrico-peretti.github.io/", "mainEntity": {"@type": "Person", "name": "Enrico Peretti", "url": "https://enrico-peretti.github.io/", "image": "https://enrico-peretti.github.io/photo.jpg", "jobTitle": "Astrophysicist", "description": "Theoretical astrophysicist working on particle acceleration, cosmic rays, gamma rays and neutrinos", "affiliation": {"@type": "Organization", "name": "INAF, Osservatorio Astrofisico di Arcetri"}, "sameAs": ["https://orcid.org/0000-0003-0543-0467", "https://github.com/enrico-peretti"]}}</script>
@@ -29,26 +29,25 @@ nav{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:0 24px;padding:1
 h1{font-size:clamp(40px,6vw,64px);line-height:1;letter-spacing:-.035em;margin:0 0 12px}
 .role{font-size:18px;color:#f3b9c6;margin-bottom:24px}.lead{font-size:clamp(19px,2.2vw,24px);line-height:1.35;margin-bottom:26px}
 .go{display:flex;flex-wrap:wrap;gap:12px;margin:0}.go a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1.5px solid #f3b9c6;border-radius:4px;text-decoration:none;font-weight:500}.go a:first-child{background:#fdf1f4;border-color:#fdf1f4;color:var(--wine)}
-.art{position:absolute;z-index:1;margin:0;right:max(-3vw,calc(50vw - 720px));top:50%;translate:0 -50%;width:clamp(480px,64vw,840px);aspect-ratio:1}
-.art img{width:100%;height:100%;display:block;mask:linear-gradient(90deg,transparent,#000 34%),linear-gradient(transparent,#000 14%,#000 86%,transparent);mask-composite:intersect}
-.art span{position:absolute;font-size:15px;line-height:1;white-space:nowrap;text-shadow:0 0 6px #2a0718,0 0 2px #2a0718}
-@media(max-width:620px){.first{display:block;min-height:0;padding:14px 0 0}.say{width:auto}.art{position:relative;right:auto;top:auto;translate:none;width:calc(100% + 32px);margin:4px -16px 0}.art img{mask:linear-gradient(transparent,#000 12%,#000 90%,transparent)}.art span{font-size:13px}}
+.art{position:absolute;z-index:1;margin:0;right:max(4px,calc(50vw - 680px));top:50%;translate:0 -50%;width:clamp(430px,58vw,740px);aspect-ratio:1}
+.art img{width:100%;height:100%;display:block;mask:linear-gradient(90deg,transparent,#000 26%)}
+@media(max-width:620px){.first{display:block;min-height:0;padding:14px 0 0}.say{width:auto}.art{position:relative;right:auto;top:auto;translate:none;width:calc(100% + 32px);margin:4px -16px 0}.art img{mask:none}}
 </style>
 <header class="hero" id="top"><div class="in">
-<nav aria-label="Main"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#talks">Talks</a><a href="#path">Path</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main"><a href="#about">About</a><a href="#path">Path</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#talks">Talks</a><a href="#contact">Contact</a></nav>
 <div class="first"><div class="say">
 <h1>Enrico Peretti</h1>
 <p class="role">Theoretical astrophysicist, INAF Arcetri, Florence</p>
 <p class="lead">Winds and jets from galaxies, black holes and stars can turn ordinary matter into the most energetic particles we know. I model how, and which signals reach us.</p>
 <p class="go"><a href="#publications">Publications</a><a href="#contact">Get in touch</a></p>
 </div>
-<figure class="art"><img src="hero.webp" width="1500" height="1500" alt="Illustration of an active black hole: a glowing accretion disc drives a wide, turbulent red wind while a narrow pale-blue jet crosses it. Protons, electrons, gamma rays and neutrinos stream out."><span style="left:73%;top:9%">jet</span><span style="left:59%;top:35%">wind</span><span style="left:80%;top:25.5%">proton</span><span style="left:77%;top:52.5%">gamma ray</span><span style="left:72%;top:66%">neutrino</span><span style="left:67%;top:84%">electron</span></figure>
+<figure class="art"><img src="sketch.svg" width="1000" height="1000" alt="Hand-drawn style sketch of a black hole with a red accretion disc, two slender pale-blue jets and soft red winds of sprayed gas. Wavy arrows for photons, dashed arrows for neutrinos, circled plus signs for protons and spirals for electrons fly outwards."></figure>
 </div></div></header>
 
 <style>
 .news{background:var(--ice);color:#2b0a1a;padding-block:26px}.news p{margin:0;font-size:19px;max-width:80ch}.news a{color:#8f1230}
 .themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:40px 48px}
-.themes article{border-top:2px solid var(--ink);padding-top:16px}.themes p{font-size:17px}@media(min-width:621px) and (max-width:900px){.themes{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}}
+.themes article{border-top:2px solid var(--ink);padding-top:16px}.themes p{font-size:17px}.refs span{white-space:nowrap;color:var(--soft);font-size:15px}@media(min-width:621px) and (max-width:900px){.themes{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}}
 </style>
 <section class="band news"><div class="in"><p><strong>New, December 2026.</strong> My invited mini-review on the origin of high-energy neutrinos in starburst galaxies and non-jetted active galactic nuclei is accepted in Frontiers in Astronomy and Space Sciences. <a href="https://arxiv.org/abs/2612.36746">Read it on arXiv</a></p></div></section>
 
@@ -64,49 +63,8 @@ h1{font-size:clamp(40px,6vw,64px);line-height:1;letter-spacing:-.035em;margin:0 
 <p class="big">I work on the theory of cosmic accelerators: where particles gain their energy, how they travel, and what light and neutrinos they leave behind.</p>
 <p>In my PhD I started from the crowded nuclei of starburst galaxies, then followed the particles outwards, into the giant bubbles that galactic winds carve around them. The same physics led me to the fast winds of active black holes, to the neutrinos of NGC 1068, and back home to star clusters and X-ray binaries in the Milky Way.</p>
 <p>Today I am in the High Energy Astrophysics group at the Arcetri Observatory, where my recent work looks at particle acceleration inside slow, sub-relativistic jets.</p>
+<p>I am a member of the CTAO and ASTRI Mini-Array collaborations. Within CTAO, I coordinate the Seyfert Task-force.</p>
 <p>I am also a guest researcher at two laboratories in Paris: Astroparticule et Cosmologie (APC) and LUX (Paris Observatory, Sorbonne/Jussieu Campus).</p></div>
-</div></section>
-
-<section class="band" id="research"><div class="in"><h2>Research</h2><div class="themes">
-<article><h3>Starburst galaxies and their winds</h3><p>Galaxies forming stars at an intense rate can trap cosmic rays in their nuclei and launch winds thousands of light-years wide. I model how particles are confined, accelerated and released there, and how much starbursts add to the diffuse gamma-ray and neutrino sky.</p><p><a href="https://arxiv.org/abs/1812.01996">Starburst nuclei, 2019</a><br><a href="https://arxiv.org/abs/2104.10978">Starburst-driven winds, 2022</a></p></article>
-<article><h3>Ultra-fast outflows from active galaxies</h3><p>Supermassive black holes can drive mildly relativistic winds. In our models the shock that ends such a wind takes protons up to EeV energies, which makes these outflows candidate sources of ultra-high-energy cosmic rays.</p><p><a href="https://arxiv.org/abs/2301.13689">Acceleration at EeV, 2023</a><br><a href="https://arxiv.org/abs/2303.03298">The Seyfert galaxy NGC 4151, 2025</a></p></article>
-<article><h3>Accelerators in the Milky Way (PeVatrons)</h3><p>The same shock physics works at smaller scales: star clusters, novae, and the bubbles blown by ultra-luminous X-ray sources. The latter may push protons to PeV energies, a long-standing puzzle for Galactic cosmic rays.</p><p><a href="https://arxiv.org/abs/2411.08762">Ultra-luminous X-ray sources, 2025</a><br><a href="https://arxiv.org/abs/2603.16647">Shocks in sub-relativistic jets, 2026</a></p></article>
-<article><h3>Neutrinos from black-hole coronae</h3><p>NGC 1068 appears to shine in neutrinos while staying dark in TeV gamma rays. With colleagues I test whether magnetised, turbulent plasma close to the black hole can explain both facts, and what the wider Seyfert population contributes.</p><p><a href="https://arxiv.org/abs/2407.01678">A turbulent corona in NGC 1068, 2024</a><br><a href="https://arxiv.org/abs/2603.18214">Constraints from Seyfert galaxies, 2026</a></p></article>
-</div></div></section>
-
-<style>
-#research{padding-top:0}#publications{background:var(--tint)}
-.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
-.tools input[type=search]{flex:1 1 240px;min-height:46px;padding:0 14px;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--soft);border-radius:4px}
-button{min-height:44px;padding:0 16px;font:inherit;font-size:16px;color:var(--ink);background:transparent;border:1.5px solid var(--soft);border-radius:4px;cursor:pointer}
-button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.tools label{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-right:12px}.tools input[type=checkbox]{width:20px;height:20px;accent-color:var(--hot)}
-.main .year:first-child{margin-top:14px}.year{display:grid;grid-template-columns:110px minmax(0,1fr);border-top:2px solid var(--ink);padding-top:14px;margin-top:22px}.year h4{font-size:30px;line-height:1.2;margin:0 0 10px}
-.kind>h3{font-size:26px;margin:0 0 4px}.kind>h3 span{font-weight:400;color:var(--soft)}.main{background:var(--bg);margin:22px calc(-1*clamp(0px,2.5vw,32px)) 48px;padding:clamp(20px,2.5vw,32px)}
-.short{list-style:none;margin:14px 0 40px;padding:0;columns:2 380px;column-gap:48px}.short li{break-inside:avoid;border-top:1px solid var(--soft);padding:12px 0}.short a{color:var(--ink);font-size:16px;line-height:1.35}.short span{display:block;font-size:16px;line-height:1.35}.short a:hover{color:var(--hot)}.short small{display:block;font-size:14px;color:var(--soft)}.short small a{font:inherit;color:inherit}.short b{color:var(--ink)}
-.year ul{list-style:none;margin:0;padding:0}.year li{margin-bottom:20px}.year li a{font-weight:500;font-size:18px;line-height:1.3;color:var(--ink)}.year li a:hover{color:var(--hot)}
-.year li small a{font:inherit;color:inherit}.year small{display:block;font-size:15px;color:var(--soft)}.year b{color:var(--ink)}
-@media(max-width:620px){.year{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="publications"><div class="in"><h2>Publications</h2>
-<div class="tools" id="topics" role="group" aria-label="Topic"></div>
-<div class="tools"><input type="search" id="q" placeholder="Search title, author, journal" aria-label="Search publications"><label><input type="checkbox" id="lead"> First or corresponding author</label></div>
-<p id="none" aria-live="polite"></p>
-<div class="kind main" id="journal"><h3>Journal articles <span></span></h3><div></div></div>
-<div class="two"><div class="kind" id="preprints"><h3>Preprints <span></span></h3><div></div></div>
-<div class="kind" id="proceedings"><h3>Proceedings <span></span></h3><div></div></div></div>
-<p style="margin-top:28px"><a href="https://inspirehep.net/literature?q=a%20E.Peretti.1%20and%20not%20t%20%22single-photon%22">Full record with citations on INSPIRE</a></p>
-</div></section>
-
-<style>
-#talks .kind{margin-bottom:44px}#talks li b{display:block;font-size:18px;line-height:1.3}#talks .year li{margin-bottom:18px}#talks .year i{font-style:normal;display:block}
-.plain{list-style:none;margin:14px 0 0;padding:0;columns:3 260px;column-gap:40px}.plain li{break-inside:avoid;border-top:1px solid var(--line);padding:9px 0;font-size:16px;line-height:1.4}.plain li b{font-size:16px!important}.plain span{color:var(--soft);font-size:15px}
-#path{padding-top:24px}
-</style>
-<section class="band" id="talks"><div class="in"><h2>Talks</h2>
-<div class="kind" id="invited"><h3>Invited talks <span></span></h3><div></div></div>
-<div class="kind" id="contributed"><h3>Contributed talks <span></span></h3><ul class="plain"></ul></div>
-<div class="kind" id="seminars"><h3>Seminars and colloquia <span></span></h3><ul class="plain"></ul></div>
 </div></section>
 
 <style>
@@ -120,6 +78,55 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var
 <li><strong>Astroparticule et Cosmologie</strong>Université Paris Cité, CNRS, France<br><span>2023–2024</span><p>Postdoctoral fellow</p></li>
 <li><strong>INAF, Arcetri Observatory</strong>Florence, Italy<br><span>2024–present</span><p>Postdoctoral fellow</p></li>
 </ol></div></section>
+
+<section class="band" id="research"><div class="in"><h2>Research</h2><div class="themes">
+<article><h3>Starburst galaxies and their winds</h3><p>Galaxies forming stars at an intense rate can trap cosmic rays in their nuclei and launch winds thousands of light-years wide. I model how particles are confined, accelerated and released there, and how much starbursts add to the diffuse gamma-ray and neutrino sky.</p><p class="refs"><a href="https://arxiv.org/abs/1812.01996">Cosmic rays in starburst nuclei</a> <span>Peretti et al. 2019</span><br><a href="https://arxiv.org/abs/1911.06163">Contribution of starburst nuclei to the diffuse flux</a> <span>Peretti et al. 2020</span><br><a href="https://arxiv.org/abs/2104.10978">Starburst-driven galactic winds</a> <span>Peretti et al. 2022</span><br><a href="https://arxiv.org/abs/2402.01541">Galactic bubbles and magnetic fields</a> <span>Meliani et al. 2024</span></p></article>
+<article><h3>Ultra-fast outflows from active galaxies</h3><p>Supermassive black holes can drive mildly relativistic winds. In our models the shock that ends such a wind takes protons up to EeV energies, which makes these outflows candidate sources of ultra-high-energy cosmic rays.</p><p class="refs"><a href="https://arxiv.org/abs/2301.13689">Acceleration at EeV energies</a> <span>Peretti et al. 2023</span><br><a href="https://arxiv.org/abs/2303.03298">The Seyfert galaxy NGC 4151</a> <span>Peretti et al. 2025</span><br><a href="https://arxiv.org/abs/2411.05667">Ultra-high-energy cosmic rays from outflows</a> <span>Ehlert et al. 2025</span><br><a href="https://arxiv.org/abs/2603.08701">Very-high-energy gamma rays from outflows</a> <span>Le Nagat Neher et al. 2026</span></p></article>
+<article><h3>Accelerators in the Milky Way (PeVatrons)</h3><p>The same shock physics works at smaller scales: supernovae, star clusters, novae, and the bubbles blown by ultra-luminous X-ray sources. The latter may push protons to PeV energies, a long-standing puzzle for Galactic cosmic rays.</p><p class="refs"><a href="https://arxiv.org/abs/2411.08762">Ultra-luminous X-ray sources as PeVatrons</a> <span>Peretti et al. 2025</span><br><a href="https://arxiv.org/abs/2603.16647">Recollimation shocks in subrelativistic jets</a> <span>Peretti et al. 2026</span><br><a href="https://arxiv.org/abs/2201.09583">The first days of core-collapse supernovae</a> <span>Cristofari et al. 2022</span></p></article>
+<article><h3>Neutrinos from black-hole coronae</h3><p>NGC 1068 appears to shine in neutrinos while staying dark in TeV gamma rays. With colleagues I test whether magnetised, turbulent plasma close to the black hole can explain both facts, and what the wider Seyfert population contributes.</p><p class="refs"><a href="https://arxiv.org/abs/2407.01678">A turbulent corona in NGC 1068</a> <span>Fiorillo et al. 2024</span><br><a href="https://arxiv.org/abs/2603.18214">Seyfert galaxies constrain coronal turbulence</a> <span>Testagrossa et al. 2026</span></p></article>
+</div></div></section>
+
+<style>
+#research{padding-top:0}#publications{background:var(--tint)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.tools input[type=search]{flex:1 1 240px;min-height:46px;padding:0 14px;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--soft);border-radius:4px}
+button{min-height:44px;padding:0 16px;font:inherit;font-size:16px;color:var(--ink);background:transparent;border:1.5px solid var(--soft);border-radius:4px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tools label{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-right:12px}.tools input[type=checkbox]{width:20px;height:20px;accent-color:var(--hot)}
+.panel .year:first-child{margin-top:14px}.year{display:grid;grid-template-columns:110px minmax(0,1fr);border-top:2px solid var(--ink);padding-top:14px;margin-top:22px}.year h4{font-size:30px;line-height:1.2;margin:0 0 10px}
+.kind>h3{font-size:26px;margin:0 0 4px}.kind>h3 span{font-weight:400;color:var(--soft)}.panel{background:var(--bg);border-radius:6px;padding:clamp(18px,2.5vw,32px)}.panel .close{margin-top:20px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,2vw,24px);margin-bottom:24px}
+.tile{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;padding:clamp(16px,2.6vw,30px) 6px;background:var(--bg);border:2px solid var(--ink);border-radius:6px;text-align:center;transition:translate .15s}
+.tile:hover{translate:0 -3px;border-color:var(--hot)}.tile svg{width:clamp(54px,9vw,92px);margin-bottom:8px;overflow:visible}.tile .f{fill:#f2596a}.tile .l{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.tile strong{font-size:clamp(15px,2.1vw,21px);line-height:1.2}.tile .n{font-size:clamp(15px,1.8vw,18px);color:var(--soft)}.tile .n::after{content:"Open";display:block;margin-top:6px;color:var(--hot);text-decoration:underline;text-underline-offset:3px}
+.tile[aria-expanded=true]{background:var(--wine);color:#fdf1f4;border-color:var(--wine)}.tile[aria-expanded=true] .n{color:#e9c3d0}.tile[aria-expanded=true] .n::after{content:"Close";color:#fdf1f4}
+.short{list-style:none;margin:14px 0 40px;padding:0;columns:2 380px;column-gap:48px}.short li{break-inside:avoid;border-top:1px solid var(--soft);padding:12px 0}.short a{color:var(--ink);font-size:16px;line-height:1.35}.short span{display:block;font-size:16px;line-height:1.35}.short a:hover{color:var(--hot)}.short small{display:block;font-size:14px;color:var(--soft)}.short small a{font:inherit;color:inherit}.short b{color:var(--ink)}
+.year ul{list-style:none;margin:0;padding:0}.year li{margin-bottom:20px}.year li a{font-weight:500;font-size:18px;line-height:1.3;color:var(--ink)}.year li a:hover{color:var(--hot)}
+.year li small a{font:inherit;color:inherit}.year small{display:block;font-size:15px;color:var(--soft)}.year b{color:var(--ink)}
+@media(max-width:620px){.year{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="publications"><div class="in"><h2>Publications</h2>
+<div class="tiles"><button class="tile" id="t-journal" aria-expanded="false" aria-controls="journal"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="f" d="M10 16q12-5 23 3v34q-11-7-23-3zM56 16q-12-5-23 3v34q11-7 23-3z"/><path class="l" d="M8 13q13-5 24 3 11-8 24-3v35q-13-4-24 4-11-8-24-4zM32 16v36M15 23q6-1 11 2M15 32q6-1 11 2M49 23q-6-1-11 2M49 32q-6-1-11 2"/></svg><strong>Journal articles</strong><span class="n"></span></button><button class="tile" id="t-preprints" aria-expanded="false" aria-controls="preprints"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="f" d="M17 11h23l10 11v35H17z"/><path class="l" d="M14 8h23l11 11v35H14zM37 8v11h11M21 28h19M21 36h19M21 44h11"/></svg><strong>Preprints</strong><span class="n"></span></button><button class="tile" id="t-proceedings" aria-expanded="false" aria-controls="proceedings"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="f" d="M23 11h31v36H23z"/><path class="l" d="M20 8h32v36H20zM14 15v35h32M8 22v35h32M27 18h18M27 26h18M27 34h10"/></svg><strong>Proceedings</strong><span class="n"></span></button></div>
+<div id="filters" hidden><div class="tools" id="topics" role="group" aria-label="Topic"></div>
+<div class="tools"><input type="search" id="q" placeholder="Search title, author, journal" aria-label="Search publications"><label><input type="checkbox" id="lead"> First or corresponding author</label></div></div>
+<div class="kind panel" id="journal" hidden><h3>Journal articles <span></span></h3><div></div><button class="close">Close</button></div>
+<div class="kind panel" id="preprints" hidden><h3>Preprints <span></span></h3><div></div><button class="close">Close</button></div>
+<div class="kind panel" id="proceedings" hidden><h3>Proceedings <span></span></h3><div></div><button class="close">Close</button></div>
+<p style="margin-top:28px"><a href="https://inspirehep.net/literature?q=a%20E.Peretti.1%20and%20not%20t%20%22single-photon%22">Full record with citations on INSPIRE</a></p>
+</div></section>
+
+<style>
+#talks .panel{background:var(--tint)}#talks li b{display:block;font-size:18px;line-height:1.3}#talks .year li{margin-bottom:18px}#talks .year i{font-style:normal;display:block}
+.plain{list-style:none;margin:14px 0 0;padding:0;columns:3 260px;column-gap:40px}.plain li{break-inside:avoid;border-top:1px solid var(--line);padding:9px 0;font-size:16px;line-height:1.4}.plain li b{font-size:16px!important}.plain span{color:var(--soft);font-size:15px}
+#path{padding-top:0}
+</style>
+<section class="band" id="talks"><div class="in"><h2>Talks</h2>
+<div class="tiles"><button class="tile" id="t-invited" aria-expanded="false" aria-controls="invited"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="f" d="M27 9q9-4 14 5v17q-5 9-14 4-4-3-4-8V16q0-5 4-7z"/><path class="l" d="M22 16a10 10 0 0 1 20 0v14a10 10 0 0 1-20 0zM14 29q1 18 18 18t18-18M32 47v10M22 57h20M23 21h7M23 28h7"/></svg><strong>Invited talks</strong><span class="n"></span></button><button class="tile" id="t-contributed" aria-expanded="false" aria-controls="contributed"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="f" d="M12 13h46v30H12z"/><path class="l" d="M9 10h46v30H9zM5 10h54M32 40v8M20 57l12-9 12 9M17 32l9-9 7 5 13-12"/></svg><strong>Contributed talks</strong><span class="n"></span></button><button class="tile" id="t-seminars" aria-expanded="false" aria-controls="seminars"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="f" d="M14 11h41v23H14z"/><path class="l" d="M11 8h42v23H11zM19 16h19M19 23h11M16 45a5 5 0 1 0-.1 0M32 45a5 5 0 1 0-.1 0M48 45a5 5 0 1 0-.1 0M8 57q1-9 8-9t8 9q1-9 8-9t8 9q1-9 8-9t8 9"/></svg><strong>Seminars</strong><span class="n"></span></button></div>
+<div class="kind panel" id="invited" hidden><h3>Invited talks <span></span></h3><div></div><button class="close">Close</button></div>
+<div class="kind panel" id="contributed" hidden><h3>Contributed talks <span></span></h3><ul class="plain"></ul><button class="close">Close</button></div>
+<div class="kind panel" id="seminars" hidden><h3>Seminars and colloquia <span></span></h3><ul class="plain"></ul><button class="close">Close</button></div>
+</div></section>
+
 
 <style>
 #contact{background:var(--wine);color:#fdf1f4}#contact a{color:#fdf1f4}.mail{font-size:clamp(20px,3.4vw,34px);font-weight:500;overflow-wrap:anywhere}
@@ -187,7 +194,7 @@ const P=[
 [2019,'Observation of inverse Compton emission from a long γ-ray burst','MAGIC Collaboration; et al., incl. Peretti, E.','Nature 575, 459','2006.07251','tr',0,'10.1038/s41586-019-1754-6'],
 [2019,'Cosmic ray transport and radiative processes in nuclei of starburst galaxies','Peretti, E.; Blasi, P.; Aharonian, F.; Morlino, G.','MNRAS 487, 168','1812.01996','sb',0,'10.1093/mnras/stz1161'],
 [2015,'Temporal properties of bright BGO GRBs detected by Fermi','Bissaldi, E.; Peretti, E.; Longo, F.','2014 Fermi Symposium, eConf C14102.1','1502.04714','tr',1]];
-const T=[['','All topics'],['sb','Starbursts and winds'],['agn','Active galaxies'],['gal','Milky Way'],['tr','Transients and more']];
+const T=[['','All topics'],['sb','Starbursts and winds'],['agn','Active galaxies'],['gal','Milky Way accelerators'],['tr','Transients and more']];
 const $=i=>document.getElementById(i),esc=s=>s.replace(/&/g,'&amp;');let topic='';
 const url=p=>p[4]?'https://arxiv.org/abs/'+p[4]:p[7]?'https://doi.org/'+p[7]:'';
 const draw=()=>{
@@ -196,14 +203,17 @@ const draw=()=>{
  const all=P.filter(p=>(!topic||p[5].split(' ').includes(topic))&&(!$('lead').checked||p[2].startsWith('Peretti')||p[4]==='2507.16527')&&w.every(x=>p.slice(0,5).join(' ').toLowerCase().includes(x)));
  const item=(p,y)=>`<li>${url(p)?`<a href="${url(p)}">${esc(p[1])}</a>`:`<span>${esc(p[1])}</span>`}<small>${esc(p[2]).replace('Peretti, E.','<b>Peretti, E.</b>')}</small><small>${y}${p[7]?`<a href="https://doi.org/${p[7]}">${esc(p[3])}</a>`:esc(p[3])}${p[4]?' · arXiv:'+p[4]:''}</small></li>`;
  const kind=p=>p[6]?'proceedings':p[3]==='arXiv preprint'?'preprints':'journal';
- $('none').textContent=all.length?'':'Nothing matches. Try another word or topic.';
- for(const k of ['journal','preprints','proceedings']){const r=all.filter(p=>kind(p)===k),e=$(k);e.hidden=!r.length;e.querySelector('h3 span').textContent=r.length;
-  e.querySelector('div').innerHTML=k==='journal'?[...new Set(r.map(p=>p[0]))].map(y=>`<div class="year"><h4>${y}</h4><ul>${r.filter(p=>p[0]===y).map(p=>item(p,'')).join('')}</ul></div>`).join(''):`<ul class="short">${r.map(p=>item(p,p[0]+' · ')).join('')}</ul>`}};
+ for(const k of ['journal','preprints','proceedings']){const r=all.filter(p=>kind(p)===k),e=$(k);e.querySelector('h3 span').textContent=$('t-'+k).querySelector('.n').textContent=r.length;
+  e.querySelector('div').innerHTML=!r.length?'<p>Nothing matches here. Try another word or topic.</p>':k==='journal'?[...new Set(r.map(p=>p[0]))].map(y=>`<div class="year"><h4>${y}</h4><ul>${r.filter(p=>p[0]===y).map(p=>item(p,'')).join('')}</ul></div>`).join(''):`<ul class="short">${r.map(p=>item(p,p[0]+' · ')).join('')}</ul>`}};
 $('topics').onclick=e=>{const b=e.target.closest('button');if(b){topic=b.dataset.t;draw();$('topics').querySelector(`[data-t="${topic}"]`).focus()}};
 $('q').oninput=$('lead').onchange=draw;
 $('copy').onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText('enrico.peretti.science@gmail.com');b.textContent='Copied'}catch{b.textContent='Select the address above to copy it'}};
-const h=window.claude?.hot,go=s=>{if(s&&s.q!==undefined){topic=s.t;$('q').value=s.q;$('lead').checked=s.l}draw()};
-h?.snapshot?.(()=>({t:topic,q:$('q').value,l:$('lead').checked}));h?.ready?h.ready(go):go(h?.data);
+// tiles: one open list per section
+const show=(k,on)=>{const sec=$(k).closest('section');for(const b of sec.querySelectorAll('.tile')){const id=b.id.slice(2),o=on&&id===k;b.setAttribute('aria-expanded',o);$(id).hidden=!o}if(sec.id==='publications')$('filters').hidden=!on};
+for(const b of document.querySelectorAll('.tile'))b.onclick=()=>show(b.id.slice(2),b.getAttribute('aria-expanded')!=='true');
+for(const b of document.querySelectorAll('.close'))b.onclick=()=>{const k=b.closest('.panel').id;show(k,false);$('t-'+k).focus({preventScroll:true});$('t-'+k).scrollIntoView({block:'center'})};
+const h=window.claude?.hot,go=s=>{if(s&&s.q!==undefined){topic=s.t;$('q').value=s.q;$('lead').checked=s.l}draw();(s?.o||[]).forEach(k=>$(k)&&show(k,true))};
+h?.snapshot?.(()=>({t:topic,q:$('q').value,l:$('lead').checked,o:[...document.querySelectorAll('.tile[aria-expanded=true]')].map(b=>b.id.slice(2))}));h?.ready?h.ready(go):go(h?.data);
 }</script><script>{
 // Invited: [year, event, kind, place, title]. Contributed: [year, event, place]. Seminars: [date, host institute, place]
 const I=[
@@ -232,7 +242,7 @@ const I=[
 const C=[[2026,'Journée scientifique CTA-France','Paris, France'],[2026,'Leonardo III γ-ray meeting','Florence, Italy'],[2026,'Gamma-2026','Heidelberg, Germany'],[2024,'Leonardo I γ-ray meeting','Florence, Italy'],[2023,'ICRC 2023','Nagoya, Japan'],[2022,'6th International Symposium on UHECRs','L’Aquila, Italy'],[2022,'European Cosmic Ray Symposium','Nijmegen, Netherlands'],[2022,'Rencontres de Moriond (VHEPU)','La Thuile, Italy'],[2021,'ICRC 2021','Berlin, Germany, online'],[2019,'ICRC 2019','Madison, USA']];
 const S=[['May 2026','University of Turin','Turin, Italy'],['May 2026','INAF-OAB','Merate, Italy'],['May 2026','INAF-OAPD','Padua, Italy'],['February 2026','LUX','Meudon, France'],['February 2026','IPAG','Grenoble, France'],['December 2025','OCA','Nice, France'],['November 2025','IAP','Paris, France'],['September 2025','Galactic TeV source meeting','online'],['May 2025','INAF-IASF','Palermo, Italy'],['April 2025','ICAP seminar','Paris, France'],['February 2025','LPTHE, Sorbonne','Paris, France'],['December 2024','MPI','Potsdam, Germany'],['October 2024','IRAP','Toulouse, France'],['June 2024','OCA','Nice, France'],['May 2024','CDY Initiative','online'],['January 2024','University of Nova Gorica','Nova Gorica, Slovenia'],['December 2023','APC','Paris, France'],['December 2023','IJCLab','Orsay, France'],['December 2023','University of Geneva','Geneva, Switzerland'],['November 2023','LUPM','Montpellier, France'],['April 2023','NTNU','Trondheim, Norway'],['March 2023','DESY','Zeuthen, Germany'],['November 2022','RWTH','Aachen, Germany'],['June 2022','HUJI','Jerusalem, online'],['June 2022','LAPTh','Annecy, France'],['April 2022','OAR','Rome, Italy'],['January 2022','IFPU','Trieste, Italy'],['October 2021','PSL','Meudon, France'],['June 2021','MPI','Berlin, Germany, online']];
 const q=x=>document.querySelector(x);
-for(const [k,a] of [['invited',I],['contributed',C],['seminars',S]])q('#'+k+' h3 span').textContent=a.length;
+for(const [k,a] of [['invited',I],['contributed',C],['seminars',S]])q('#'+k+' h3 span').textContent=q('#t-'+k+' .n').textContent=a.length;
 q('#invited div').innerHTML=[...new Set(I.map(t=>t[0]))].map(y=>`<div class="year"><h4>${y}</h4><ul>${I.filter(t=>t[0]===y).map(t=>`<li><b>${t[4]}</b><i>${t[1]}</i><small>${t[2]} · ${t[3]}</small></li>`).join('')}</ul></div>`).join('');
 for(const [k,a] of [['contributed',C],['seminars',S]])q('#'+k+' ul').innerHTML=a.map(t=>`<li><b>${t[1]}</b><span>${t[2]} · ${t[0]}</span></li>`).join('');
 }</script>
